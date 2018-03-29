@@ -29,4 +29,18 @@ Using the primary constructor to declare and initialize properties with `val` an
 
     class Person(val name: String)
 
+## Creating instances
+
+Works as a function call (no need of a `new` keyword):
+
+    val empty = Empty()
+    val person = Person("John Doe")
+
+## Defining data classes
+
+Data classes will have `equals()`, `hashCode()`, `toString()` and `copy()` automatically generated,
+unless they are explicitly defined in the class:
+
+    data class Person(val name: String = "", val age: Int = 0)
+
 
