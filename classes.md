@@ -76,3 +76,29 @@ Unless it can be inferred from the argument:
 ```kotlin
     val box = Box(1)
 ```
+
+## Inheritance
+
+By default, a class inherits implicitly from superclass `Any` (which is different than `java.lang.Object`).
+To derive explicitly from a superclass:
+
+```kotlin
+    open class Base(a: Int)
+    class Derived(a: Int) : Base(a)
+```
+Note: the primary constructor of the superclass has to be called. The superclass must be declared with
+the `open` keyword, otherwise it is considered *final*.
+
+To override methods, they must also be declared with `open` in the superclass and the `override` keyword
+must be used in the subclass:
+
+```kotlin
+    open class Base {
+        open fun f() {} // can be overridden in subclasses
+        fun g() {} // cannot be overridden
+    }
+    class Derived(a: Int) : Base(a) {
+        override fun f() {}
+    }
+```
+
