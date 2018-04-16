@@ -4,3 +4,5 @@ Welcome to the kotlin-notes wiki!
 
 [Classes and inheritance](classes)
 
+[Kotlin idioms](idioms)
+
