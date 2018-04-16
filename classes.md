@@ -102,3 +102,12 @@ must be used in the subclass:
     }
 ```
 
+## Singletons
+
+To define a singleton:
+
+```kotlin
+    object Singleton {
+        val name = "Name"
+    }
+```
